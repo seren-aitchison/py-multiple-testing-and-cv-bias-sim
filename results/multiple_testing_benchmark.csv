@@ -1,0 +1,5 @@
+method,true_positives,false_positives,fdr,power
+Raw p < 0.05,49,44,0.4731,0.98
+BH FDR < 0.05,49,3,0.0577,0.98
+Bonferroni < 0.05,44,0,0.0,0.88
+Bonferroni < 0.05,44,0,0.0,0.88
